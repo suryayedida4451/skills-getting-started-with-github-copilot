@@ -70,6 +70,35 @@ section h3 {
   color: #0066cc;
 }
 
+.activity-card .participants {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+}
+
+.activity-card .participants p {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.activity-card .participants ul {
+  list-style: disc inside;
+  padding-left: 1rem;
+  margin: 0;
+  color: #555;
+}
+
+.activity-card .participants li {
+  margin-bottom: 6px;
+}
+
+.activity-card .participants li.empty {
+  color: #999;
+  font-style: italic;
+}
+
 .activity-card p {
   margin-bottom: 8px;
 }
